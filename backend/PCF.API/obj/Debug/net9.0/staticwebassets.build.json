@@ -1,0 +1,1 @@
+{"Version":1,"Hash":"4mCMv/20W2LeWEpIndPxzjS2eKBRdhJxAWVme+Kd8Vg=","Source":"PCF.API","BasePath":"/","Mode":"Root","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[{"Name":"PCF.API/wwwroot","Source":"PCF.API","ContentRoot":"/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/wwwroot/","BasePath":"/","Pattern":"**"}],"Assets":[],"Endpoints":[]}

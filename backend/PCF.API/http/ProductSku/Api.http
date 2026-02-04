@@ -1,0 +1,69 @@
+###
+# Environment Variables
+###
+@Api_HostAddress = http://0.0.0.0:5101
+@jwt_token = 
+
+##################################################
+# Product Sku API
+##################################################
+
+###
+# Get all product skus
+GET {{Api_HostAddress}}/api/product-skus
+Accept: application/json
+Authorization: Bearer {{jwt_token}}
+
+###
+
+# Create a new product sku
+# @name createProductSku
+POST {{Api_HostAddress}}/api/product-skus
+Content-Type: application/json
+Authorization: Bearer {{jwt_token}}
+
+{
+  "productId": "PROD-00001",
+  "name": {
+    "en": "My SKU",
+    "th": "SKU ของฉัน"
+  },
+  "skuCode": "MYSKU-001",
+  "barcode": "1234567890123",
+  "productType": "FINISHED_GOOD",
+  "uomId": "UOM-00001",
+  "isSellable": true,
+  "isStockable": true,
+  "sellingPrice": 199.99
+}
+
+> {%
+    client.global.set("new_product_sku_id", response.body.id);
+%}
+
+###
+
+# Get product sku by ID
+GET {{Api_HostAddress}}/api/product-skus/{{new_product_sku_id}}
+Accept: application/json
+Authorization: Bearer {{jwt_token}}
+
+###
+
+# Update a product sku
+PUT {{Api_HostAddress}}/api/product-skus/{{new_product_sku_id}}
+Content-Type: application/json
+Authorization: Bearer {{jwt_token}}
+
+{
+  "sellingPrice": 249.99,
+  "active": false
+}
+
+###
+
+# Delete a product sku
+DELETE {{Api_HostAddress}}/api/product-skus/{{new_product_sku_id}}
+Authorization: Bearer {{jwt_token}}
+
+###

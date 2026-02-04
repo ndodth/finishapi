@@ -1,0 +1,64 @@
+###
+# Environment Variables
+###
+@Api_HostAddress = http://0.0.0.0:5101
+@jwt_token = 
+
+##################################################
+# Role API
+##################################################
+
+###
+# Get all roles
+GET {{Api_HostAddress}}/api/roles
+Accept: application/json
+Authorization: Bearer {{jwt_token}}
+
+###
+
+# Create a new role
+# @name createRole
+POST {{Api_HostAddress}}/api/roles
+Content-Type: application/json
+Authorization: Bearer {{jwt_token}}
+
+{
+  "name": "admin",
+  "displayName": "Administrator",
+  "description": "System administrator role",
+  "systemRole": true
+}
+
+> {%
+    client.global.set("new_role_id", response.body.id);
+%}
+
+###
+
+# Get role by ID
+GET {{Api_HostAddress}}/api/roles/{{new_role_id}}
+Accept: application/json
+Authorization: Bearer {{jwt_token}}
+
+###
+
+# Update a role
+PUT {{Api_HostAddress}}/api/roles/{{new_role_id}}
+Content-Type: application/json
+Authorization: Bearer {{jwt_token}}
+
+{
+  "name": "super_admin",
+  "displayName": "Super Administrator",
+  "description": "Super system administrator role",
+  "systemRole": true,
+  "active": true
+}
+
+###
+
+# Delete a role
+DELETE {{Api_HostAddress}}/api/roles/{{new_role_id}}
+Authorization: Bearer {{jwt_token}}
+
+###

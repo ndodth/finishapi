@@ -1,0 +1,61 @@
+###
+# Environment Variables
+###
+@Api_HostAddress = http://0.0.0.0:5101
+@jwt_token = 
+
+##################################################
+# Permission API
+##################################################
+
+###
+# Get all permissions
+GET {{Api_HostAddress}}/api/auth/permissions
+Accept: application/json
+Authorization: Bearer {{jwt_token}}
+
+###
+
+# Create a new permission
+# @name createPermission
+POST {{Api_HostAddress}}/api/auth/permissions
+Content-Type: application/json
+Authorization: Bearer {{jwt_token}}
+
+{
+  "resource": "users",
+  "action": "read",
+  "description": "Permission to read user data"
+}
+
+> {%
+    client.global.set("new_permission_id", response.body.id);
+%}
+
+###
+
+# Get permission by ID
+GET {{Api_HostAddress}}/api/auth/permissions/{{new_permission_id}}
+Accept: application/json
+Authorization: Bearer {{jwt_token}}
+
+###
+
+# Update a permission
+PUT {{Api_HostAddress}}/api/auth/permissions/{{new_permission_id}}
+Content-Type: application/json
+Authorization: Bearer {{jwt_token}}
+
+{
+  "resource": "users",
+  "action": "write",
+  "description": "Permission to write user data"
+}
+
+###
+
+# Delete a permission
+DELETE {{Api_HostAddress}}/api/auth/permissions/{{new_permission_id}}
+Authorization: Bearer {{jwt_token}}
+
+###

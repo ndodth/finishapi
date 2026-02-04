@@ -1,0 +1,7 @@
+# Database Scripts Directory
+
+This directory contains SQL scripts for database operations including:
+- Database schema creation
+- Data migration scripts  
+- Seed data scripts
+- Database maintenance scripts

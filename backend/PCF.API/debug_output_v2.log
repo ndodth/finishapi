@@ -1,0 +1,52 @@
+Using launch settings from /Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Properties/launchSettings.json...
+Building...
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/PurchaseOrders/Services/PurchaseOrdersService.cs(10,7): warning CS0105: The using directive for 'PCF.API.Modules.PurchaseOrders.Dtos' appeared previously in this namespace [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/ProductSkuUom/Controllers/ProductSkuUomController.cs(22,27): warning CS8669: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context. Auto-generated code requires an explicit '#nullable' directive in source. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/ProductSkuUom/Controllers/ProductSkuUomController.cs(23,27): warning CS8669: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context. Auto-generated code requires an explicit '#nullable' directive in source. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/ProductSkuUom/Services/IProductSkuUomService.cs(10,15): warning CS8669: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context. Auto-generated code requires an explicit '#nullable' directive in source. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/ProductSkuUom/Services/IProductSkuUomService.cs(11,15): warning CS8669: The annotation for nullable reference types should only be used in code within a '#nullable' annotations context. Auto-generated code requires an explicit '#nullable' directive in source. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/GoodsReceipts/Services/GoodsReceiptService.cs(314,28): warning CS8604: Possible null reference argument for parameter 'uomId' in 'Task GoodsReceiptService.CreateNewLotAsync(string productSkuId, string uomId, string? warehouseId, decimal qty, DateTime receivedDateUtc, CancellationToken ct)'. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/GoodsReceipts/Services/GoodsReceiptService.cs(332,32): warning CS8604: Possible null reference argument for parameter 'uomId' in 'Task GoodsReceiptService.ReduceLotsFifoForDayAsync(string productSkuId, string uomId, string? warehouseId, DateTime dayStartUtc, DateTime dayEndUtc, decimal returnQty, DateTime nowUtc, CancellationToken ct)'. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/GoodsReceipts/Services/GoodsReceiptService.cs(348,32): warning CS8604: Possible null reference argument for parameter 'uomId' in 'Task GoodsReceiptService.ResetLotsForDayAsync(string productSkuId, string uomId, string? warehouseId, DateTime dayStartUtc, DateTime dayEndUtc, DateTime nowUtc, CancellationToken ct)'. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/GoodsReceipts/Services/GoodsReceiptService.cs(655,25): warning CS8601: Possible null reference assignment. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/GoodsReceipts/Services/GoodsReceiptService.cs(657,27): warning CS8602: Dereference of a possibly null reference. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/PurchaseOrders/Services/PurchaseOrdersService.cs(482,13): warning CS0219: The variable 'createPurchaseOrders' is assigned but its value is never used [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/SalesOrder/Services/SalesOrderService.cs(883,41): warning CS8604: Possible null reference argument for parameter 's' in 'string SalesOrderService.NormalizeKey(string s)'. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/PurchaseOrders/Services/PurchaseOrdersService.cs(550,51): warning CS8604: Possible null reference argument for parameter 'notes' in 'IEnumerable<string> PurchaseOrdersService.ExtractSalesOrderIds(string notes)'. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/PurchaseOrders/Services/PurchaseOrdersService.cs(933,100): warning CS8604: Possible null reference argument for parameter 'fromUomId' in 'Task<decimal?> IUomConversionService.ConvertQuantityAsync(string productSkuId, string fromUomId, string toUomId, decimal quantity)'. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/PurchaseOrders/Services/PurchaseOrdersService.cs(1074,52): warning CS8604: Possible null reference argument for parameter 'fromUomId' in 'Task<decimal?> IUomConversionService.ConvertQuantityAsync(string productSkuId, string fromUomId, string toUomId, decimal quantity)'. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/PurchaseOrders/Services/PurchaseOrdersService.cs(1074,68): warning CS8604: Possible null reference argument for parameter 'toUomId' in 'Task<decimal?> IUomConversionService.ConvertQuantityAsync(string productSkuId, string fromUomId, string toUomId, decimal quantity)'. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/PurchaseOrders/Services/PurchaseOrdersService.cs(1107,33): warning CS8601: Possible null reference assignment. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/PurchaseOrders/Services/PurchaseOrdersService.cs(690,18): warning CS0219: The variable 'isWeightBased' is assigned but its value is never used [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/PurchaseOrders/Services/PurchaseOrdersService.cs(1480,44): warning CS8602: Dereference of a possibly null reference. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/PurchaseOrders/Services/PurchaseOrdersService.cs(1551,39): warning CS8625: Cannot convert null literal to non-nullable reference type. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Modules/PurchaseOrders/Services/PurchaseOrdersService.cs(2529,25): warning CS8601: Possible null reference assignment. [/Users/ndod/Documents/GitHub/pcf/backend/PCF.API/PCF.API.csproj]
+Database Connection String: Host=localhost;Database=pcfdb;Username=pcfapp;Password=Pa$$w0rd.PCF;Port=5432
+warn: Microsoft.EntityFrameworkCore.Model.Validation[10400]
+      Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+warn: 1/19/2026 12:07:43.280 CoreEventId.SensitiveDataLoggingEnabledWarning[10400] (Microsoft.EntityFrameworkCore.Infrastructure) 
+      Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+info: 1/19/2026 12:07:43.779 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (27ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "MigrationId", "ProductVersion"
+      FROM "__EFMigrationsHistory"
+      ORDER BY "MigrationId";
+warn: Program[0]
+      Database migration failed. Application will continue without database connection.
+      System.InvalidOperationException: An error was generated for warning 'Microsoft.EntityFrameworkCore.Migrations.PendingModelChangesWarning': The model for context 'PCFDbContext' has pending changes. Add a new migration before updating the database. See https://aka.ms/efcore-docs-pending-changes. This exception can be suppressed or logged by passing event ID 'RelationalEventId.PendingModelChangesWarning' to the 'ConfigureWarnings' method in 'DbContext.OnConfiguring' or 'AddDbContext'.
+         at Microsoft.EntityFrameworkCore.Diagnostics.EventDefinition`1.Log[TLoggerCategory](IDiagnosticsLogger`1 logger, TParam arg)
+         at Microsoft.EntityFrameworkCore.Diagnostics.RelationalLoggerExtensions.PendingModelChangesWarning(IDiagnosticsLogger`1 diagnostics, Type contextType)
+         at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.ValidateMigrations(Boolean useTransaction, String targetMigration)
+         at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Migrations.Internal.NpgsqlMigrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+         at PCF.API.Extensions.DatabaseExtensions.MigrateDatabase(WebApplication app) in /Users/ndod/Documents/GitHub/pcf/backend/PCF.API/Extensions/DatabaseExtensions.cs:line 55
+warn: Microsoft.AspNetCore.Server.Kestrel[0]
+      Overriding address(es) 'http://0.0.0.0:5101'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5101
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /Users/ndod/Documents/GitHub/pcf/backend/PCF.API

@@ -1,0 +1,20 @@
+version: "3.8"
+
+services:
+  api:
+    container_name: pcf-backend
+    build: .
+    image: pcf-backend:1.0.0
+    restart: always
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ConnectionStrings__DefaultConnection=Host=103.13.228.91;Database=pcfdb;Username=pcfapp;Password=Pa$$w0rd.PCF
+    ports:
+      - "5101:5101"
+    volumes:
+      - /Users/syaco/Documents/GitHub/pcf/backend/wwwroot/uploads:/app/wwwroot/uploads
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

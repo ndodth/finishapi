@@ -1,0 +1,85 @@
+###
+# Environment Variables
+###
+@Api_HostAddress = http://0.0.0.0:5101
+@jwt_token = 
+
+##################################################
+# Product Sku Uom API Test
+##################################################
+
+###
+# 1. Create a new product sku to test with
+# @name createProductSku
+POST {{Api_HostAddress}}/api/product-skus
+Content-Type: application/json
+Authorization: Bearer {{jwt_token}}
+
+{
+  "productId": "PROD-00001",
+  "name": {
+    "en": "Test SKU for UOM",
+    "th": "SKU สำหรับทดสอบ UOM"
+  },
+  "skuCode": "SKU-UOM-TEST",
+  "barcode": "1234567890123",
+  "productType": "FINISHED_GOOD",
+  "uomId": "UOM-00001",
+  "isSellable": true,
+  "isStockable": true,
+  "sellingPrice": 10
+}
+
+> {%
+    client.global.set("product_sku_id_for_uom_test", response.body.id);
+%}
+
+###
+# 2. Get the list of UOMs for the new product sku
+# Should return only the base UOM
+GET {{Api_HostAddress}}/api/product-sku-uom?productSkuId={{product_sku_id_for_uom_test}}
+Accept: application/json
+Authorization: Bearer {{jwt_token}}
+
+###
+# 3. Update the list of UOMs for the new product sku
+# Add a "Pack of 12" and a "Case of 24"
+PUT {{Api_HostAddress}}/api/product-sku-uom?productSkuId={{product_sku_id_for_uom_test}}
+Content-Type: application/json
+Authorization: Bearer {{jwt_token}}
+
+[
+  {
+    "id": "UOM-00001",
+    "name": "Piece",
+    "code": "PCE",
+    "ratioToBase": 1,
+    "isBaseUom": true,
+    "isDefaultSell": false
+  },
+  {
+    "id": "UOM-00002",
+    "name": "Pack",
+    "code": "PCK",
+    "ratioToBase": 12,
+    "isBaseUom": false,
+    "isDefaultSell": true
+  },
+  {
+    "id": "UOM-00003",
+    "name": "Case",
+    "code": "CSE",
+    "ratioToBase": 24,
+    "isBaseUom": false,
+    "isDefaultSell": false
+  }
+]
+
+###
+# 4. Get the list of UOMs for the new product sku again
+# Should return the updated list with 3 UOMs
+GET {{Api_HostAddress}}/api/product-sku-uom?productSkuId={{product_sku_id_for_uom_test}}
+Accept: application/json
+Authorization: Bearer {{jwt_token}}
+
+###
